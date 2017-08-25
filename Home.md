@@ -22,4 +22,6 @@ To manage the SPARKR project we use the built-in 'Issue Tracking', 'Project Mana
 ![](https://github.com/sparkrnyc/sparkr_general_docs/raw/master/imgs/wiki/zenhub/zenhub_add_to_github.png)
 6. Look again at the tabs on top of the Github page,
 ![](https://github.com/sparkrnyc/sparkr_general_docs/raw/master/imgs/wiki/zenhub/zenhub_tabs_in_github.png)
-7. Do this for every browser, that you will use for SPARKR Github,
+7. In Chrome, you can review the browser extensions, by clicking 'Window' > 'Extensions' from the navigation menu,
+![](https://github.com/sparkrnyc/sparkr_general_docs/raw/master/imgs/wiki/zenhub/zenhub_for_github_extension.png)
+8. Repeat this for every browser you will use for SPARKR Github,
