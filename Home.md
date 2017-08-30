@@ -19,7 +19,7 @@ To collaborate on the SPARKR project we use several Agile tools and methods. Git
 * 'Project Management' (PM),
 * 'Knowledge Management System' (KMS),
 *  An Agile Project Management (PM) plugin called [[Zenhub|https://www.zenhub.com/]],
-*  We use Slack to communicate with the team. 
+*  We use [[Slack|http://sparkrteam.slack.com]] to communicate with the team. 
 
 For Issue Tracking, Github has an Issues tab and a Project tab. The Issues tab lists all unordered and unfiltered Issues in your repository. 
 
