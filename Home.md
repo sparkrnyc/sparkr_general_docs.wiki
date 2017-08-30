@@ -12,3 +12,4 @@ To manage the SPARKR project we use the built-in 'Issue Tracking', 'Project Mana
 
 1. Sign up for Github, join the Github team as a collaborator,
 2. [[Install Zenhub Browser Plugin|Install-Zenhub-Browser-Plugin]],
+3. Read [[How to Collaborate on an Open Source Project|How-to-Collaborate-on-an-Open-Source-Project]]
