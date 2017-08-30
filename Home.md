@@ -8,8 +8,22 @@ To join SPARKR, first follow the instructions [here](http://sparkr.nyc/joinus/).
 ## Get Started
 Once you have completed joining SPARKR, you are ready to get started. 
 
-To manage the SPARKR project we use the built-in 'Issue Tracking', 'Project Management' (PM) and 'Knowledge Management System' (KMS) in Github. For Issue Tracking, Github has an Issues tab and a Project tab. The Issues tab lists all unordered and unfiltered Issues in your repository. The Project tab lets you create 'views' or 'filters' to order and manage your Issues. It uses Projects, Cards, and Labels to categorize by status of Issues and organize your Issues. In addition to this built-in functionality, we use Zenhub for additional management functionality, think of it as a power tool for Issue Tracking and Project Management.
-
 1. Sign up for Github, join the Github team as a collaborator,
 2. [[Install Zenhub Browser Plugin|Install-Zenhub-Browser-Plugin]],
 3. Read [[How to Collaborate on an Open Source Project|How-to-Collaborate-on-an-Open-Source-Project]]
+
+## How we Collaborate
+
+To collaborate on the SPARKR project we use several Agile tools and methods. Github has built-in 
+* 'Issue Tracking', 
+* 'Project Management' (PM),
+* 'Knowledge Management System' (KMS),
+*  An Agile Project Management (PM) plugin called Zenhub. 
+
+For Issue Tracking, Github has an Issues tab and a Project tab. The Issues tab lists all unordered and unfiltered Issues in your repository. 
+
+The Project tab lets you create 'views' or 'filters' to order and manage your Issues. It uses Projects, Cards, and Labels to categorize by status of Issues and organize your Issues. 
+
+To document how we work, what everyone needs to know, to share what you learn etc, we use an open source KMS called Wiki that is also built-into Github.
+
+In addition to this built-in functionality, we use Zenhub for additional management functionality, think of it as a power tool for Issue Tracking and Project Management.
