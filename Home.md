@@ -12,7 +12,7 @@ Once you have completed joining SPARKR, you are ready to get started.
 2. [[Install Zenhub Browser Plugin|Install-Zenhub-Browser-Plugin]],
 3. Read [[How to Collaborate on an Open Source Project|How-to-Collaborate-on-an-Open-Source-Project]]
 
-## How we Collaborate
+## Agile Tools
 
 To collaborate on the SPARKR project we use several Agile tools and methods. Github has built-in 
 * 'Issue Tracking', 
