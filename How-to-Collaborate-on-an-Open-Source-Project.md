@@ -8,11 +8,12 @@ This page explains how you collaborate on an Open Source Project like SPARKR and
 4. To contribute the formal way:
     1. Comment on the Issue to say you want to work on it
     2. Get assigned an Issue to start coding
-5. or skip formal Issue Assignment and fork the Repository to your Github account
-6. Push your code to your fork
-7. Create a Pull Request
-6. Your code is reviewed
-7. Make changes based on review comments
-8. Your code is merged
+5. or skip formal Issue Assignment
+6. fork the Repository to your Github account
+7. Push your code to your fork
+8. Create a Pull Request
+9. Your code is reviewed
+10. Make changes based on review comments
+11. Your code is merged
 
 # Q&A
