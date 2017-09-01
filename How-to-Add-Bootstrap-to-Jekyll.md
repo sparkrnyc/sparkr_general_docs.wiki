@@ -1,4 +1,4 @@
-The [first Google Search result](http://veithen.github.io/2015/03/26/jekyll-bootstrap.html) for "how to add bootstrap to jekyll" turned out to extremely helpful. Here is a simplified/more condensed version of the tutorial. Add Bootstrap to your Jekyll project in 3 steps!
+The [first Google Search result](http://veithen.github.io/2015/03/26/jekyll-bootstrap.html) for "how to add bootstrap to jekyll" turned out to extremely helpful. Here is a simplified/more condensed version of the tutorial. Add Bootstrap to your Jekyll project in 3 easy steps!
 
 # Step 1 
 If your Jekyll project folder currently does not have a folder named _sass and you have not configured a different directory in _config.yml, create a new folder in the project folder and name it _sass. 
