@@ -23,4 +23,6 @@ git merge <new-branch>
 git branch -d <new-branch>
 ```
 
-[[More info|https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging]] 
+# More info
+
+* [[Git Branching - Basic Branching and Merging|https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging]] 
