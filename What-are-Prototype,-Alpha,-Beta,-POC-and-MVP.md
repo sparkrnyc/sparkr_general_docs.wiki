@@ -30,10 +30,11 @@ Purpose: Market Segmentation
 
 The pre-Alpha and Alpha releases are basically the first implementations of the Prototype. You went from paper, mock-ups or protocode to actual running code. You are adding iteratively new core features.
 
-# Minimum Viable Product (MVP)
+## Minimum Viable Product (MVP)
 Purpose: 
 
 TBD
+
 ## Beta
 Purpose: Beta Testing with group of Beta Users
 
