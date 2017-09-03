@@ -10,7 +10,7 @@ Before you go any further, first read this:
 
 ## Git Tutorials
 
-* Creating a Branch and merging with Master
+* [[Creating a Branch and merging with Master|Creating-a-Branch-and-Merging-with-Master]]
 * Forking a Repo and Creating a Pull Request
 
 # How-tos
