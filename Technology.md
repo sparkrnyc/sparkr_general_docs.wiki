@@ -8,6 +8,11 @@ Before you go any further, first read this:
 
 * [[What are Prototype, Alpha, Beta, Proof of Concept (POC) and MVP?|What-are-Prototype,-Alpha,-Beta,-POC-and-MVP]]
 
+## Git Tutorials
+
+* Creating a Branch and merging with Master
+* Forking a Repo and Creating a Pull Request
+
 # How-tos
 
 * [[How to Add Bootstrap to Jekyll|How-to-Add-Bootstrap-to-Jekyll]]
