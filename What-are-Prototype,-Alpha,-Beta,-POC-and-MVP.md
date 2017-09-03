@@ -9,15 +9,35 @@ In this cycle of application releases, some releases are so significant for the 
 1. Prototype
     1. lo-fi Prototype
     2. Hi-fi Prototype
-2. Alpha
-3. Beta
-4. Proof of Concept (POC)
+2. Proof of Concept (POC)
+3. Alpha
+4. Beta 
 5. Minimum Viable Product (MVP)
 6. Launch
 
 ## Prototype
-Purpose: Validation
+Purpose: User Validation
 
 The prototype is often done in a tool like MarvelApp.com, InvisionApp.com, or Sketch.io. It is a visual simulation of what the User Experience (UX) of your App will look like. The purpose is that a group of test users can give you immediate feedback to validate your assumptions and ideas, even before you start coding already. 
 
+## Proof of Concept (POC)
+Purpose: Testing Technical Feasability
+
+TBD 
+
 ## Alpha
+Purpose: Market Segmentation
+
+The pre-Alpha and Alpha releases are basically the first implementations of the Prototype. You went from paper, mock-ups or protocode to actual running code. You are adding iteratively new core features.
+
+# Minimum Viable Product (MVP)
+Purpose: 
+
+TBD
+## Beta
+Purpose: Beta Testing with group of Beta Users
+
+TBD
+
+
+
