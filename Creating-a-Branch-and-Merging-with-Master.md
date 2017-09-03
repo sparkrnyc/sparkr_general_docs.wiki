@@ -9,6 +9,18 @@ which is shorthand for
 git branch <new-branch>
 git checkout <new-branch>
 ```
-
+2. Now make changes, add changes to your index and commit changes,
+3. Then switch back to the master,
+```
+git checkout master
+```
+4. Merge the new-branch with the master
+```
+git merge <new-branch>
+```
+5. Delete the branch new-branch
+```
+git branch -d <new-branch>
+```
 
  
