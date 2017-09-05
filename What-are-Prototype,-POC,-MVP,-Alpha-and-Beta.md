@@ -20,7 +20,7 @@ In this cycle of application releases, some releases are so significant for the 
 ## Prototype
 Purpose: user validation
 
-The prototype is often done in a tool like MarvelApp.com, InvisionApp.com, or Sketch.io. It is a visual simulation of what the User Experience (UX) of your App will look like. The purpose is that a group of 'sponsor users' like friends, family and domain experts can give you immediate feedback to validate your assumptions and ideas, even before you start coding already. 
+The prototype is often done in a tool like MarvelApp.com, InvisionApp.com, or Sketch.io. It is a visual simulation of what the User Experience (UX) of your App will look like. The purpose is that a 'focus group' of 'sponsor users' like friends, family, stakeholders, and domain experts can give you immediate feedback to validate your assumptions and ideas, even before you start coding already. 
 
 ## Proof of Concept (POC)
 Purpose: testing technical feasability of features
