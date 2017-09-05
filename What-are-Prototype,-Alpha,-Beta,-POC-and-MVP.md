@@ -10,35 +10,35 @@ In this cycle of application releases, some releases are so significant for the 
     1. lo-fi Prototype
     2. Hi-fi Prototype
 2. Proof of Concept (POC)
-3. Alpha
-4. Beta 
-5. Minimum Viable Product (MVP)
+3. Minimum Viable Product (MVP)
+4. Alpha
+5. Beta 
 6. Launch
 
 ## Prototype
-Purpose: User Validation
+Purpose: user validation
 
 The prototype is often done in a tool like MarvelApp.com, InvisionApp.com, or Sketch.io. It is a visual simulation of what the User Experience (UX) of your App will look like. The purpose is that a group of test users can give you immediate feedback to validate your assumptions and ideas, even before you start coding already. 
 
 ## Proof of Concept (POC)
-Purpose: Testing Technical Feasability
+Purpose: testing technical feasability
 
 TBD 
 
-## Alpha
-Purpose: Market Segmentation
-
-The pre-Alpha and Alpha releases are basically the first implementations of the Prototype. You went from paper, mock-ups or protocode to actual running code. You are adding iteratively new core features.
-
 ## Minimum Viable Product (MVP)
-Purpose: 
+Purpose: the MVP forms the basis for a VC investment
 
 TBD
+
+## Alpha
+Purpose: first public release to get real user feedback
+
+The pre-Alpha and Alpha releases are basically the first public releases of your Prototype. You went from paper, mock-ups or protocode to actual running code and have added core features roughly. Now you are ready to get some real user feedback, but you are not ready to launch yet, you are not ready to have people expect a super stable application yet.
 
 ## Beta
-Purpose: Beta Testing with group of Beta Users
+Purpose: Beta testing with real users
 
-TBD
+After you collected all the user feedback from the Alpha release, you have reiterated your development and significantly improved your application. In the Beta, you don't see any obvious mistakes or shortcomings anymore, you already have processed initial user feedback, but there are likely still some hidden bugs, some people under some circumstances might still experience some instability, you are ready to test scaling up your application for real usage, but you don't yet trust 100% how your application will hold against real usage. The Beta relases is a Release Candidate (RC) – compared to your Alpha release, the core feature set is stable with greater security, resilience and efficiency.
 
 
 
