@@ -24,7 +24,7 @@ The prototype is often done in a tool like MarvelApp.com, InvisionApp.com, or Sk
 ## Proof of Concept (POC)
 Purpose: testing technical feasability
 
-TBD 
+In the Proof of Concept or POC, you already validated your assumptions and have changed the prototype to comply to the feedback by the sponsor users: your assumptions should no longer be assumptions, but truths. Now the next question is: can we technically accomplish what we want to do? You make some basic architectural decisions, choose your best options for technology stack, and do a quick and rough version, much similar like you would do in a hackathon. You can probably sign up for a few hackathons or get together and lock yourself with your team up in a hotel room for a few weekends and stamp out a POC. You can hardcode data, ignore generic functionality like login and signup, messaging, push notifications, but focus on core workflow.  
 
 ## Minimum Viable Product (MVP)
 Purpose: the MVP forms the basis for a VC investment
