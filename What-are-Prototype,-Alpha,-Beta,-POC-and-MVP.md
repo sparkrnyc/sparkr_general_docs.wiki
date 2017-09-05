@@ -12,9 +12,10 @@ In this cycle of application releases, some releases are so significant for the 
     2. Hi-fi Prototype
 2. Proof of Concept (POC)
 3. Minimum Viable Product (MVP)
-4. Alpha
-5. Beta 
-6. Launch
+4. Pre-Alpha
+5. Alpha
+6. Beta 
+7. Launch
 
 ## Prototype
 Purpose: user validation
@@ -30,6 +31,11 @@ In the Proof of Concept or POC, you already validated your assumptions and have 
 Purpose: the MVP forms the basis for a VC investment, from feature to product
 
 Now you have a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors, incubators or even accelerators. Incubators and accelerators are often meant to help you grow from POC to MVP. The MVP sometimes still does not include generic functionality like Messaging or Payment. The difference between POC and MVP, is that in the MVP, you should include all the core features, and make sure they function as they should function relatively stable, while in the POC you will 'cheat' by hardcoding some data, pulling some data from local array rather than from an API server, etc. In the MVP, you are no longer testing features, but you are testing the product as a whole. In the process from POC to MVP, you also go from feature to product. 
+
+## Pre-Alpha
+Purpose: Iterate further development between MVP Alpha
+
+I just included the term here, because you sometimes will hear terms like pre-alpha or pre-beta. You can endlessly vary on the 'pre-' terminology and create some exclusive buzz about releases by giving sneak peeks to some group of power users for instance.
 
 ## Alpha
 Purpose: first public release, first public testing to get real user feedback
