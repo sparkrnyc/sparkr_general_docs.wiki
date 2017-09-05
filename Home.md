@@ -28,3 +28,5 @@ The Project tab lets you create 'views' or 'filters' to order and manage your Is
 To document how we work, what everyone needs to know, to share what you learn etc, we use an open source KMS called Wiki that is also built-into Github.
 
 In addition to this built-in functionality, we use Zenhub for additional management functionality, think of it as a power tool for Issue Tracking and Project Management.
+
+* [[What are Prototype, Proof of Concept (POC), MVP, Alpha, and Beta?|What-are-Prototype,-POC,-MVP,-Alpha-and-Beta]]
