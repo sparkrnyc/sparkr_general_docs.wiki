@@ -32,7 +32,7 @@ Purpose: the MVP forms the basis for a VC investment, from feature to product
 Now you have a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors, incubators or even accelerators. Incubators and accelerators are often meant to help you grow from POC to MVP. The MVP sometimes still does not include generic functionality like Messaging or Payment. The difference between POC and MVP, is that in the MVP, you should include all the core features, and make sure they function as they should function relatively stable, while in the POC you will 'cheat' by hardcoding some data, pulling some data from local array rather than from an API server, etc. In the MVP, you are no longer testing features, but you are testing the product as a whole. In the process from POC to MVP, you also go from feature to product. 
 
 ## Alpha
-Purpose: first public release to get real user feedback
+Purpose: first public release, first public testing to get real user feedback
 
 The pre-Alpha and Alpha releases are basically the first public releases of your Prototype. You went from paper, mock-ups or protocode to actual running code and have added core features roughly. Now you are ready to get some real user feedback, but you are not ready to launch yet, you are not ready to have people expect a super stable application yet.
 
