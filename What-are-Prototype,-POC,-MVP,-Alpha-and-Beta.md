@@ -17,6 +17,8 @@ In this cycle of application releases, some releases are so significant for the 
 6. Beta 
 7. Launch
 
+All the terms below are interpreted slightly different by many people still, and there is no strict gold standard definition for each of the terms. Nevertheless, these terms will help you define some milestones in your development process.
+
 ## Prototype
 Purpose: user validation
 
@@ -30,7 +32,11 @@ In the Proof of Concept or POC, you already validated your assumptions and have 
 ## Minimum Viable Product (MVP)
 Purpose: the MVP forms the basis for a VC investment, from feature to product
 
-The term MVP was popularized by Eric Reis in his book The Lean Startup. With a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors. The difference between POC and MVP, is that in the MVP, you now include the complete feature set and make sure they function relatively stable. In the POC you still 'cheat' by hardcoding some data, pulling some data from local array rather than from an API server, leave out generic functionality like Messaging or Payment. In the MVP, you are no longer testing features, but you are testing the product as a whole. In the process from POC to MVP, you also go from feature to product. 
+The term MVP was popularized by Eric Reis in his book 'The Lean Startup'. 
+
+"MVP is the version of the product that enables a full turn of the Build-Measure-Learn loop with the minimal amount of effort and the least amount of development time. The minimum viable product lacks many of the features that may prove essential later on."
+
+With a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors. The difference between POC and MVP, is that in the MVP, you now include the complete feature set and make sure they function relatively stable. In the POC you still 'cheat' by hardcoding some data, pulling some data from local array rather than from an API server, leave out generic functionality like Messaging or Payment. In the MVP, you are no longer testing features, but you are testing the product as a whole. In the process from POC to MVP, you also go from feature to product. 
 
 Incubators and Accelerators often help you grow from POC to MVP.
 
