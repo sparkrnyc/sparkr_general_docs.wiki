@@ -29,7 +29,7 @@ In the Proof of Concept or POC, you already validated your assumptions and have 
 ## Minimum Viable Product (MVP)
 Purpose: the MVP forms the basis for a VC investment
 
-TBD
+Now you have a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors, incubators or even accelerators. Incubators and accelerators are often meant to help you grow from POC to MVP. 
 
 ## Alpha
 Purpose: first public release to get real user feedback
