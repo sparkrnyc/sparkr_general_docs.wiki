@@ -25,7 +25,7 @@ Purpose: user validation
 The prototype is often done in a tool like MarvelApp.com, InvisionApp.com, or Sketch.io. It is a visual simulation of what the User Experience (UX) of your App will look like. The purpose is that a 'focus group' of 'sponsor users' like friends, family, stakeholders, and domain experts can give you immediate feedback to validate your assumptions and ideas, even before you start coding already. 
 
 ## Proof of Concept (POC)
-Purpose: testing technical feasibility of features
+Purpose: testing technical feasibility of features, test fundamental business hypotheses 
 
 In the Proof of Concept or POC, you already validated your assumptions and have changed the prototype to comply to the feedback by the sponsor users: your assumptions should no longer be assumptions, but truths. Now the next question is: can we technically accomplish what we want to do? You make some basic architectural decisions, choose your best options for technology stack, and do a quick and rough version, much similar like you would do in a hackathon. You can probably sign up for a few hackathons or get together and lock yourself with your team up in a hotel room for a few weekends and stamp out a POC. You can hardcode data, ignore generic functionality like login and signup, messaging, push notifications, but focus on core workflow. You are testing the viability of features. 
 
