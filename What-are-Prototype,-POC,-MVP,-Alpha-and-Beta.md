@@ -30,7 +30,9 @@ In the Proof of Concept or POC, you already validated your assumptions and have 
 ## Minimum Viable Product (MVP)
 Purpose: the MVP forms the basis for a VC investment, from feature to product
 
-Now you have a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors, incubators or even accelerators. Incubators and accelerators are often meant to help you grow from POC to MVP. The MVP sometimes still does not include generic functionality like Messaging or Payment. The difference between POC and MVP, is that in the MVP, you should include all the core features, and make sure they function as they should function relatively stable, while in the POC you will 'cheat' by hardcoding some data, pulling some data from local array rather than from an API server, etc. In the MVP, you are no longer testing features, but you are testing the product as a whole. In the process from POC to MVP, you also go from feature to product. 
+Now you have a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors. The difference between POC and MVP, is that in the MVP, you now include the complete feature set and make sure they function relatively stable. In the POC you still 'cheat' by hardcoding some data, pulling some data from local array rather than from an API server, leave out generic functionality like Messaging or Payment. In the MVP, you are no longer testing features, but you are testing the product as a whole. In the process from POC to MVP, you also go from feature to product. 
+
+Incubators and Accelerators often help you grow from POC to MVP.
 
 ## Pre-Alpha
 Purpose: Iterate further development between MVP Alpha, market validation.
