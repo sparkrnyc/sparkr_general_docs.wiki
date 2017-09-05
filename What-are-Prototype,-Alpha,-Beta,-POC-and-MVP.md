@@ -27,7 +27,7 @@ Purpose: testing technical feasability of features
 In the Proof of Concept or POC, you already validated your assumptions and have changed the prototype to comply to the feedback by the sponsor users: your assumptions should no longer be assumptions, but truths. Now the next question is: can we technically accomplish what we want to do? You make some basic architectural decisions, choose your best options for technology stack, and do a quick and rough version, much similar like you would do in a hackathon. You can probably sign up for a few hackathons or get together and lock yourself with your team up in a hotel room for a few weekends and stamp out a POC. You can hardcode data, ignore generic functionality like login and signup, messaging, push notifications, but focus on core workflow. You are testing the viability of features.
 
 ## Minimum Viable Product (MVP)
-Purpose: the MVP forms the basis for a VC investment
+Purpose: the MVP forms the basis for a VC investment, from feature to product
 
 Now you have a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors, incubators or even accelerators. Incubators and accelerators are often meant to help you grow from POC to MVP. The MVP sometimes still does not include generic functionality like Messaging or Payment. The difference between POC and MVP, is that in the MVP, you should include all the core features, and make sure they function as they should function relatively stable, while in the POC you will 'cheat' by hardcoding some data, pulling some data from local array rather than from an API server, etc. In the MVP, you are no longer testing features, but you are testing the product as a whole. In the process from POC to MVP, you also go from feature to product. 
 
@@ -41,5 +41,7 @@ Purpose: Beta testing with real users
 
 After you collected all the user feedback from the Alpha release, you have reiterated your development and significantly improved your application. In the Beta, you don't see any obvious mistakes or shortcomings anymore, you already have processed initial user feedback, but there are likely still some hidden bugs, some people under some circumstances might still experience some instability, you are ready to test scaling up your application for real usage, but you don't yet trust 100% how your application will hold against real usage. The Beta relases is a Release Candidate (RC) – compared to your Alpha release, the core feature set is stable with greater security, resilience and efficiency.
 
+## Launch
+Purpose: Your product is ready, now go build a business
 
-
+TBD
