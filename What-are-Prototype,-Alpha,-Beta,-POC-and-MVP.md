@@ -2,7 +2,7 @@ Agile is an iterative way to develop and release very quickly many small version
 
 Releases are named or referred to often by using so-called [[Semantic Versioning|http://semver.org/]], which looks like v0.1.2. You see 3 numbers that represent versions for MAJOR.MINOR.PATCH updates:
 
-* The first number refers to MAJOR releases, in this example '0'. Major refers to releases from 0 (Prototype to Alpha) to Beta (0 or 1), and incrementally to versions that change the User Experience or the application drastically. 
+* The first number refers to MAJOR releases, in this example '0'. Major refers to releases from 0 (Prototype to Beta) to Release (1 to n), and incrementally to versions that change the User Experience or the application drastically. 
 * The second number refers to MINOR releases, in this example '1'. Every scrum is in principle a new Minor release.
 * The third number refers to PATCH releases, in this example '2'. You use Patch releases to fix bugs and super small changes. 
 
