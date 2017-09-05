@@ -30,7 +30,7 @@ Purpose: testing technical feasibility of features, test fundamental business hy
 In the Proof of Concept or POC, you already validated your assumptions and have changed the prototype to comply to the feedback by the sponsor users: your assumptions should no longer be assumptions, but truths. Now the next question is: can we technically accomplish what we want to do? You make some basic architectural decisions, choose your best options for technology stack, and do a quick and rough version, much similar like you would do in a hackathon. You can probably sign up for a few hackathons or get together and lock yourself with your team up in a hotel room for a few weekends and stamp out a POC. You can hardcode data, ignore generic functionality like login and signup, messaging, push notifications, but focus on core workflow. You are testing the viability of features. 
 
 ## Minimum Viable Product (MVP)
-Purpose: the MVP forms the basis for a VC investment, from feature to product
+Purpose: the MVP forms the basis for a VC investment, from feature to product, validate as many aspects of the application as possible for maximum learning at least development
 
 The term MVP was popularized by Eric Reis in his book '[[The Lean Startup|https://en.wikipedia.org/wiki/Lean_startup]]'. 
 
