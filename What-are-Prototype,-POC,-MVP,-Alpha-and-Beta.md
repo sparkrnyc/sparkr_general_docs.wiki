@@ -23,9 +23,9 @@ Purpose: user validation
 The prototype is often done in a tool like MarvelApp.com, InvisionApp.com, or Sketch.io. It is a visual simulation of what the User Experience (UX) of your App will look like. The purpose is that a 'focus group' of 'sponsor users' like friends, family, stakeholders, and domain experts can give you immediate feedback to validate your assumptions and ideas, even before you start coding already. 
 
 ## Proof of Concept (POC)
-Purpose: testing technical feasibility of features, market validation
+Purpose: testing technical feasibility of features
 
-In the Proof of Concept or POC, you already validated your assumptions and have changed the prototype to comply to the feedback by the sponsor users: your assumptions should no longer be assumptions, but truths. Now the next question is: can we technically accomplish what we want to do? You make some basic architectural decisions, choose your best options for technology stack, and do a quick and rough version, much similar like you would do in a hackathon. You can probably sign up for a few hackathons or get together and lock yourself with your team up in a hotel room for a few weekends and stamp out a POC. You can hardcode data, ignore generic functionality like login and signup, messaging, push notifications, but focus on core workflow. You are testing the viability of features. During the POC phase, you also look at the number and location of users, interests, preferences, and habits of users.
+In the Proof of Concept or POC, you already validated your assumptions and have changed the prototype to comply to the feedback by the sponsor users: your assumptions should no longer be assumptions, but truths. Now the next question is: can we technically accomplish what we want to do? You make some basic architectural decisions, choose your best options for technology stack, and do a quick and rough version, much similar like you would do in a hackathon. You can probably sign up for a few hackathons or get together and lock yourself with your team up in a hotel room for a few weekends and stamp out a POC. You can hardcode data, ignore generic functionality like login and signup, messaging, push notifications, but focus on core workflow. You are testing the viability of features. 
 
 ## Minimum Viable Product (MVP)
 Purpose: the MVP forms the basis for a VC investment, from feature to product
@@ -33,9 +33,9 @@ Purpose: the MVP forms the basis for a VC investment, from feature to product
 Now you have a POC, the next step is to make the POC work properly, so you can show off your application to investors like VC, angel investors, incubators or even accelerators. Incubators and accelerators are often meant to help you grow from POC to MVP. The MVP sometimes still does not include generic functionality like Messaging or Payment. The difference between POC and MVP, is that in the MVP, you should include all the core features, and make sure they function as they should function relatively stable, while in the POC you will 'cheat' by hardcoding some data, pulling some data from local array rather than from an API server, etc. In the MVP, you are no longer testing features, but you are testing the product as a whole. In the process from POC to MVP, you also go from feature to product. 
 
 ## Pre-Alpha
-Purpose: Iterate further development between MVP Alpha
+Purpose: Iterate further development between MVP Alpha, market validation.
 
-I just included the term here, because you sometimes will hear terms like pre-alpha or pre-beta. You can endlessly vary on the 'pre-' terminology and create some exclusive buzz about releases by giving sneak peeks to some group of power users for instance.
+I just included the term here, because you sometimes will hear terms like pre-alpha or pre-beta. You can endlessly vary on the 'pre-' terminology and create some exclusive buzz about releases by giving sneak peeks to some group of power users for instance. In Alpha, you also look at the number and location of users, interests, preferences, habits of users, and investigate your pricing strategy.
 
 ## Alpha
 Purpose: first public release, first public testing to get real user feedback
