@@ -6,7 +6,7 @@ Before you go any further, first read this:
 
 # Tutorials
 
-* [[What are Prototype, Alpha, Beta, Proof of Concept (POC) and MVP?|What-are-Prototype,-Alpha,-Beta,-POC-and-MVP]]
+* [[What are Prototype, Alpha, Beta, Proof of Concept (POC) and MVP?|What-are-Prototype,-POC,-MVP,-Alpha-and-Beta]]
 
 ## Git Tutorials
 
