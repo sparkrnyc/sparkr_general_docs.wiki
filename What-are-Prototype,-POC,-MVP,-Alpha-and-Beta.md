@@ -32,7 +32,7 @@ In the Proof of Concept or POC, you already validated your assumptions and have 
 ## Minimum Viable Product (MVP)
 Purpose: the MVP forms the basis for a VC investment, from feature to product
 
-The term MVP was popularized by Eric Reis in his book 'The Lean Startup'. 
+The term MVP was popularized by Eric Reis in his book '[[The Lean Startup|https://en.wikipedia.org/wiki/Lean_startup]]'. 
 
 "MVP is the version of the product that enables a full turn of the Build-Measure-Learn loop with the minimal amount of effort and the least amount of development time. The minimum viable product lacks many of the features that may prove essential later on."
 
