@@ -14,7 +14,7 @@ Before you go any further, first read this:
 
 ## Server Tutorials
 
-* [[ Loopback.io Getting Started|http://loopback.io/getting-started/]]
+* [[ Loopback.io - Getting Started|http://loopback.io/getting-started/]]
 
 ## Git Tutorials
 
