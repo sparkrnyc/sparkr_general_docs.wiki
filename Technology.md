@@ -11,6 +11,7 @@ Before you go any further, first read this:
 ## Mobile Tutorials
 
 * [[Angular2 - Getting Started|https://angular.io/guide/quickstart]]
+* [[Create an Angular2-Ionic2 Mobile App with a List, Nested Detail and Form Pattern|https://medium.com/nycdev/create-an-angular2-ionic2-mobile-app-with-a-list-nested-detail-and-form-pattern-c03c9195dfa6]]
 
 ## Server Tutorials
 
