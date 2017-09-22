@@ -1,4 +1,4 @@
-The official documentation and some helpful resources for development in Ionic can be viewed [here](https://ionicframework.com/docs/developer-resources/). At the time this tutorial was written, the Ionic 2 Crash Course was slightly outdated.
+The official documentation and some helpful resources for development in Ionic can be viewed [here](https://ionicframework.com/docs/developer-resources/). 
 
 # Install the Dependencies
 First, have Node.js installed. In the Node.js command line, enter the command 
