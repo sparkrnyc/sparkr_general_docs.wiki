@@ -11,10 +11,10 @@ In this cycle of application releases, some releases are so significant for the 
     1. lo-fi Prototype
     2. Hi-fi Prototype
 2. Proof of Concept (POC)
-3. Minimum Viable Product (MVP)
-4. Pre-Alpha
-5. Alpha
-6. Beta 
+3. Pre-Alpha
+4. Alpha
+5. Beta 
+6. Minimum Viable Product (MVP)
 7. Launch
 
 All the terms below are interpreted slightly different by many people still, and there is no strict gold standard definition for each of the terms. Nevertheless, these terms will help you define some milestones in your development process.
