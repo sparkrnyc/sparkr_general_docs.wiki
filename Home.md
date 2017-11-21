@@ -13,7 +13,7 @@ Once you have completed joining SPARKR, you are ready to get started.
 3. Read [[How to Collaborate on an Open Source Project|How-to-Collaborate-on-an-Open-Source-Project]]
 4. Go to the 'sparkr_mobile' repo if you want to contribute to the mobile app,
 5. Go to the Board tab, and find an Issue in the 'Progress' or 'Backlog' columns that are unassigned,
-6. You can filter for 'Newbie' if you have little experience in the required technology (Ionic for mobile) 
+6. You can filter for 'good first issue' if you have little experience in the required technology (Ionic for mobile) 
 
 ## Agile Tools
 
